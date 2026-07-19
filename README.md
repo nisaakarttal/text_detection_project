@@ -119,6 +119,6 @@ Bu proje MIT Lisansı kapsamında sunulmaktadır.
 
 ## Geliştirici
 
-Hayrunnisa (Nisa) Kartal
+Hayrunnisa Kartal
 
 GitHub: https://github.com/nisaakarttal
